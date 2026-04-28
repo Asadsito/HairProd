@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 40 20% 92%;
+    --card: 0 0% 7%;
+    --card-foreground: 40 20% 92%;
+    --popover: 0 0% 7%;
+    --popover-foreground: 40 20% 92%;
+    --primary: 43 72% 55%;
+    --primary-foreground: 0 0% 4%;
+    --secondary: 0 0% 12%;
+    --secondary-foreground: 40 20% 85%;
+    --muted: 0 0% 10%;
+    --muted-foreground: 40 10% 55%;
+    --accent: 43 50% 40%;
+    --accent-foreground: 40 20% 92%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 40 15% 18%;
+    --input: 40 15% 18%;
+    --ring: 43 72% 55%;
+    --radius: 0.5rem;
+    --font-heading: 'Playfair Display', Georgia, serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .font-heading {
+    font-family: var(--font-heading);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+  .gold-glow {
+    box-shadow: 0 0 30px rgba(202, 169, 80, 0.2), 0 0 80px rgba(202, 169, 80, 0.08);
+  }
+  .gold-glow-sm {
+    box-shadow: 0 0 15px rgba(202, 169, 80, 0.15);
+  }
+  .gold-gradient {
+    background: linear-gradient(135deg, #d4a843, #a8792e);
+  }
+  .gold-text-gradient {
+    background: linear-gradient(135deg, #e8c56a, #c9a040, #a8792e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .section-divider {
+    border-top: 1px solid hsl(40 15% 18%);
+  }
+}
